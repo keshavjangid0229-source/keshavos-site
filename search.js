@@ -71,6 +71,7 @@ function installSpotlight() {
   });
   input.addEventListener('input', render);
   input.addEventListener('keydown', event => {
+    if (event.isComposing || event.keyCode === 229) return;
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();
       select(selected + (event.key === 'ArrowDown' ? 1 : -1));
@@ -79,6 +80,7 @@ function installSpotlight() {
   });
   overlay.addEventListener('click', event => { if (event.target === overlay) close(); });
   document.addEventListener('keydown', event => {
+    if (event.isComposing || event.keyCode === 229) return;
     if ((event.metaKey || event.ctrlKey) && (event.key.toLowerCase() === 'k' || event.key === ' ')) {
       event.preventDefault();
       if (overlay.classList.contains('show')) close(); else open();
