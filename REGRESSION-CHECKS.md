@@ -7,3 +7,7 @@ Change an appearance option and inspect its accessibility state. The newly selec
 ## Spotlight respects text composition
 
 Use an input method in Spotlight and press Enter to confirm a composition. Check that the shortcut does not open a result during composition. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/d4f3568a832e6ef92bd89e1c5ca7787c9687c1a8)
+
+## Spotlight keeps keyboard focus inside
+
+Open Spotlight and press Tab repeatedly. Focus should cycle between its search field and close control. Activate the close control to dismiss it. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/5fc11071c4fdcf0572ea15ae65ab09d0e2b5e6ce)
