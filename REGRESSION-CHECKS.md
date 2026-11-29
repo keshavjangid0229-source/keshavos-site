@@ -11,3 +11,7 @@ Use an input method in Spotlight and press Enter to confirm a composition. Check
 ## Spotlight keeps keyboard focus inside
 
 Open Spotlight and press Tab repeatedly. Focus should cycle between its search field and close control. Activate the close control to dismiss it. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/5fc11071c4fdcf0572ea15ae65ab09d0e2b5e6ce)
+
+## Opened apps stay in front during startup
+
+Launch an app while the desktop is starting. Check that startup activity leaves the opened window in front. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/536095e20da7e6aec42728da61e6e226fcbd2670)
