@@ -114,9 +114,9 @@ function initApp(id, win){
     });
     // Reflect current state
     const cur = document.documentElement.dataset.theme || "light";
-    $$("[data-theme-set]", win).forEach(b => b.classList.toggle("sel", b.dataset.themeSet === cur));
+    $$("[data-theme-set]", win).forEach(b => setOptionSelected(b, b.dataset.themeSet === cur));
     const acc = document.documentElement.style.getPropertyValue("--accent") || "#0a84ff";
-    $$("[data-accent]", win).forEach(b => b.classList.toggle("sel", b.dataset.accent === acc.trim()));
+    $$("[data-accent]", win).forEach(b => setOptionSelected(b, b.dataset.accent === acc.trim()));
   }
   if(id === "trash"){
     const b = $("#emptyTrash", win);
@@ -319,17 +319,21 @@ function initMusic(win){
 }
 
 /* Appearance + accent (Settings) */
+function setOptionSelected(button, selected){
+  button.classList.toggle("sel", selected);
+  button.setAttribute("aria-pressed", String(selected));
+}
 function applyTheme(t, silent = false){
   settingsStore.theme = t;
   if(!silent) saveSettings();
   if(t === "dark") document.documentElement.dataset.theme = "dark";
   else delete document.documentElement.dataset.theme;
-  $$("[data-theme-set]").forEach(b => b.classList.toggle("sel", b.dataset.themeSet === t));
+  $$("[data-theme-set]").forEach(b => setOptionSelected(b, b.dataset.themeSet === t));
   if(!silent) toast("Appearance: " + (t === "dark" ? "OLED Black" : "Light"));
 }
 function applyAccent(color){
   document.documentElement.style.setProperty("--accent", color);
-  $$("[data-accent]").forEach(b => b.classList.toggle("sel", b.dataset.accent === color));
+  $$("[data-accent]").forEach(b => setOptionSelected(b, b.dataset.accent === color));
   toast("Accent color badal diya");
 }
 
