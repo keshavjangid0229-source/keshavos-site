@@ -19,3 +19,7 @@ Launch an app while the desktop is starting. Check that startup activity leaves 
 ## Mobile home pages snap after a swipe
 
 On a narrow touch display, swipe between home pages and release. Check that the viewport settles on a page. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/4f5cb8ff72030d4fc4a387a8ec4793cdecd0232e)
+
+## Desktop cat resumes walking after a drag
+
+With reduced motion disabled, drag the cat and move the pointer away. Leave the tab visible and check that the cat resumes wandering. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/4330c8cd68666749e5159c7c345473fa5c57d049)
