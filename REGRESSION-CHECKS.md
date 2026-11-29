@@ -15,3 +15,7 @@ Open Spotlight and press Tab repeatedly. Focus should cycle between its search f
 ## Opened apps stay in front during startup
 
 Launch an app while the desktop is starting. Check that startup activity leaves the opened window in front. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/536095e20da7e6aec42728da61e6e226fcbd2670)
+
+## Mobile home pages snap after a swipe
+
+On a narrow touch display, swipe between home pages and release. Check that the viewport settles on a page. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/4f5cb8ff72030d4fc4a387a8ec4793cdecd0232e)
