@@ -27,3 +27,7 @@ With reduced motion disabled, drag the cat and move the pointer away. Leave the 
 ## The music player uses the full Tough recording
 
 Open the player, select Tough and seek beyond the opening excerpt. Playback should continue in the full recording. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/a4d938b83a101d27fa03de26283b2eba7254d95e)
+
+## The lock screen displays the KeshavOS mark
+
+Reload the desktop and inspect the lock screen before unlocking. The visible mark should be the KeshavOS K. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/ff9575d38c94799a4bb8d5d57189c74c80fcc081)
