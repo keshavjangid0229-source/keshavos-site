@@ -23,3 +23,7 @@ On a narrow touch display, swipe between home pages and release. Check that the 
 ## Desktop cat resumes walking after a drag
 
 With reduced motion disabled, drag the cat and move the pointer away. Leave the tab visible and check that the cat resumes wandering. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/4330c8cd68666749e5159c7c345473fa5c57d049)
+
+## The music player uses the full Tough recording
+
+Open the player, select Tough and seek beyond the opening excerpt. Playback should continue in the full recording. [Original change](https://github.com/keshavjangid0229-source/keshavos-site/commit/a4d938b83a101d27fa03de26283b2eba7254d95e)
