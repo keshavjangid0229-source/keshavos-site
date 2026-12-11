@@ -35,10 +35,18 @@ function installSpotlight() {
       button.tabIndex = -1;
       button.innerHTML = app.icon + '<span>' + app.name + '</span><small>' + (app.kind || 'App') + '</small>';
       button.addEventListener('click', () => {
-        close(false);
-        if (app.ext) window.open(app.ext, '_blank', 'noopener');
-        else if (window.IOSMode && IOSMode.active) IOSMode.open(id);
+        close(Boolean(app.ext));
+        if (app.ext) {
+          window.open(app.ext, '_blank', 'noopener');
+          return;
+        }
+        if (window.IOSMode && IOSMode.active) IOSMode.open(id);
         else openApp(id);
+        const windowElement = wins[id]?.el;
+        if (windowElement) {
+          windowElement.tabIndex = -1;
+          windowElement.focus({ preventScroll: true });
+        }
       });
       results.appendChild(button);
     }
