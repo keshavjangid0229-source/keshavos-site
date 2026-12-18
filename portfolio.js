@@ -2,6 +2,45 @@
 
 const portfolioProjects = [
   {
+    "id": "musafiri",
+    "name": "Musafiri",
+    "mark": "M",
+    "color": "#14685b",
+    "desc": "An AI travel planner that turns dates, budget and travel style into a day-by-day itinerary.",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Supabase"
+    ],
+    "repo": "https://github.com/keshavjangid0229-source/wayfarer",
+    "demo": "https://wayfarer-keshav.vercel.app/",
+    "details": "I built a trip planner that brings destination discovery and daily planning into one place. Travellers can choose interests such as trekking or photography and revisit their plans in My Trips.",
+    "tryIt": "Explore a destination, set a departure date and budget, then choose a travel style to plan your trip.",
+    "image": "musafiri.webp",
+    "alt": "Musafiri trip planner over a mountain valley",
+    "keywords": "Wayfarer travel itinerary destinations"
+  },
+  {
+    "id": "crimetrics",
+    "name": "Crimetrics",
+    "mark": "CM",
+    "color": "#963427",
+    "desc": "An interactive India map and a dashboard for exploring crime trends with synthetic data.",
+    "tags": [
+      "Next.js",
+      "Python",
+      "DuckDB",
+      "MapLibre"
+    ],
+    "repo": "https://github.com/keshavjangid0229-source/crimetrics",
+    "demo": "https://crimetrics.vercel.app/dashboard/geography",
+    "details": "I built a map covering 36 states and union territories, with city search and category breakdowns. The model view compares M03 Drift estimates with simulated national totals. Original research data and model artifacts stay private.",
+    "tryIt": "Click Delhi and select Shahdara, or open Model evaluation to compare estimates and sample counts from 2019 to 2023.",
+    "image": "crimetrics.webp",
+    "alt": "Crimetrics India map with simulated case counts",
+    "keywords": "crime analytics India machine learning M03 Drift dashboard"
+  },
+  {
     id: 'campusgpt', name: 'CampusGPT', mark: 'AI', color: '#4b42a5',
     desc: 'An AI chat app for students with Google sign-in.',
     tags: ['TypeScript', 'Google sign-in', 'Hosted AI'],
@@ -30,7 +69,12 @@ const portfolioProjects = [
   }
 ];
 
+function projectPreview(project) {
+  if (!project.image) return '';
+  return '<img class="project-preview" src="' + project.image + '" alt="' + project.alt + '" loading="lazy">';
+}
+
 function projectLinks(project) {
   return '<a href="' + project.repo + '" target="_blank" rel="noopener">Source code</a>' +
-    ' <a href="' + project.demo + '">Live demo</a>';
+    ' <a href="' + project.demo + '" target="_blank" rel="noopener noreferrer">Live demo</a>';
 }

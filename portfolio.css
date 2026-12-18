@@ -18,3 +18,13 @@ body.plain-portfolio { margin:0; background:#101825; color:#ebf2fa; font:1rem/1.
 .portfolio-quick { display:flex; gap:.5rem; align-items:center; flex-wrap:wrap; margin:.8rem 0; }
 .portfolio-quick a { color:inherit; text-decoration:underline; }
 .proj .p-actions button { white-space:normal; }
+
+.project-preview { display:block; width:100%; height:auto; aspect-ratio:1340/850; object-fit:cover; }
+.project-detail .project-preview,.plain-portfolio .project-preview { border-radius:12px; margin:1rem 0; }
+.proj .project-preview { height:144px; object-position:center; }
+.proj .p-actions { align-items:center; flex-wrap:wrap; }
+.proj .p-actions a { color:var(--win-ink); font-weight:600; padding:7px 2px; font-size:12.5px; }
+.proj .p-actions button { min-width:100px; }
+.proj { display:flex; flex-direction:column; }
+.proj .p-body { flex:1; display:flex; flex-direction:column; }
+.proj .p-actions { margin-top:auto; }

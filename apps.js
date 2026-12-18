@@ -411,6 +411,7 @@ function initBM25(win){
   const qInput = $("#bmQuery", win), out = $("#bmResults", win);
   if(!qInput || !out) return;
   const DOCS = [
+    ...portfolioProjects.filter(p=>p.image).map(p=>({t:p.name, d:p.desc, text:p.tags.join(" ")+" "+p.keywords})),
     { t:"KeshavOS — macOS Portfolio", d:"Keshav ka personal portfolio jo browser me pura macOS desktop chalata hai. Draggable windows, magnifying dock, terminal, spotlight search aur guestbook — React aur JavaScript se bana interactive web experience.", text:"keshavos macos portfolio desktop windows dock terminal spotlight guestbook react javascript interactive web os finder safari" },
     { t:"3D Interactive Bike Model", d:"Ek interactive 3D bike model jo browser me rotate, zoom aur explore hota hai. Real-time WebGL rendering ke saath Vercel par live demo hosted hai.", text:"3d interactive bike model webgl three.js rotate zoom render browser demo vercel motorcycle graphics" },
     { t:"Keshav — Skills & Stack", d:"Keshav ka daily stack: HTML, CSS, JavaScript aur React se modern web apps, Git aur GitHub workflow, Vercel deployments aur Tailwind styling.", text:"skills html css javascript react git github vercel tailwind web development frontend stack" },
